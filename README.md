@@ -1,4 +1,4 @@
-### Hi, I'm Kumo 👋
+### Hi, I'm Specter 👋
 
 IT student in Japan who builds small, practical tools for everyday life, mostly with [Claude Code](https://code.claude.com/docs/en/overview).
 在日本讀資訊的學生，用 AI 做自己每天會用到的小工具。
